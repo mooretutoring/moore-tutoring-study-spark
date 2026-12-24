@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: moore-tutoring-study-spark
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /
